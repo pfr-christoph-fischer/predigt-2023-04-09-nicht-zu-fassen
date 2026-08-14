@@ -10,9 +10,9 @@ series: "Österliche Freudenzeit 2023"
 summary: "Glaube lebt aus der Begegnung mit dem Auferstandenen -- davon erzählen die Geschichten des Ostermorgens. Wenn er mir doch nur auch begegnet wäre! Oder ist er das?"
 source: pfarrplaner
 source_id: "368@www.pfarrplaner.de"
-cover: cover.jpg
+cover: nicht-zu-fassen.jpg
 cover_alt: "Titelbild zur Predigt \"Nicht zu fassen\"."
-audio: audio.mp3
+audio: nicht-zu-fassen.mp3
 audio_duration: "19:22"
 legacy_id: 368
 events:
